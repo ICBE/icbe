@@ -31,7 +31,7 @@
     "tw-animate-css": "1.5.0"
   },
   "devDependencies": {
-    "@astrojs/react": "7.1.0",
+    "@astrojs/react": "7.1.11",
     "@tailwindcss/vite": "4.3.5",
     "wrangler": "4.156.0"
   }
